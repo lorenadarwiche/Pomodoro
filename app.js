@@ -495,7 +495,7 @@ window.onYouTubeIframeAPIReady = function() {
   ytPlayer = new YT.Player(ytPlayerContainer, {
     width: '100%',
     height: '100%',
-    videoId: 'jfKfPfyJRdk', // lofi stream
+    videoId: 'inmtIsvuLQ0', // lofi stream
     playerVars: {
       autoplay: 0,
       mute: 0,
